@@ -15,4 +15,4 @@ Hitol 发起一个模仿耗子叔的打卡活动，由 Algorithm、Review、Tip�
 
 完成个规则要求内要做的事情，并[按规则创建 issue](https://github.com/o0w0o/ARTS/wiki/issue-%E8%A7%84%E5%88%99)
 
-一周一个周期，每周日检查 issue。
+一周一个周期，每周日[按照检查指标](https://github.com/o0w0o/ARTS/wiki/%E6%A3%80%E6%9F%A5%E6%8C%87%E6%A0%87)检查 issue。如不达标参考：[惩罚措施](https://github.com/o0w0o/ARTS/wiki/%E6%83%A9%E7%BD%9A%E6%8E%AA%E6%96%BD)
