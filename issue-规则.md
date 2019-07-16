@@ -1,3 +1,5 @@
+通过 issue/PR 进行记录、分享、打卡，请遵守下述 issue 规则。
+
 # Algorithm
 
 Algorithm 相关 issue/PR 需要打上 `algorithm` Label。
