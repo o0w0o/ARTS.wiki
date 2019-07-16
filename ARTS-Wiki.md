@@ -1,9 +1,6 @@
 # 什么是 ARTS
 
-Algorithm
-Review
-Tip
-Share
+Hitol 发起一个模仿耗子叔的打卡活动，由 Algorithm、Review、Tip、Share 四部分组成
 
 # 规则
 
